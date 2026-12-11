@@ -18,8 +18,6 @@ Developed using Python and Streamlit, the dashboard analyses five South African 
 
 The project covers financial years 2021–2025 and uses six structured datasets to support company-level analysis, cross-company comparisons, historical trend analysis, and ESG-to-financial relationship exploration.
 
-The dashboard follows the requirements outlined in the `Proposed_Dashboard.pdf` project brief.
-
 Its primary objective is to transform complex corporate disclosures into accessible, evidence-based insights that can support management analysis, sustainability reporting, and financial decision-making.
 
 ## Features
